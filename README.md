@@ -1,8 +1,7 @@
-# ndvi-change-analysis
-Vegetation change analysis using Sentinel-2 and Python
 # NDVI Change Analysis
+Vegetation change analysis using Sentinel-2 and Python
 
-## The Goalbn
+## The Goal
 Measure vegetation change in Hartebeespoort between 2019 and 2025.
 
 ## Data
