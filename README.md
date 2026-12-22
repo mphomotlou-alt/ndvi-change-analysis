@@ -3,7 +3,7 @@ Vegetation change analysis using Sentinel-2 and Python
 # NDVI Change Analysis
 
 ## The Goalbn
-Measure vegetation change in Pretoria between 2021 and 2025.
+Measure vegetation change in Hartebeespoort between 2019 and 2025.
 
 ## Data
 Sentinel-2 satellite imagery from the Copernicus Data Space.
