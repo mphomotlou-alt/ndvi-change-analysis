@@ -19,7 +19,7 @@ Measure vegetation change in Hartebeespoort between 2019 and 2025.
 ## Results
 
 ### Vegetation change map (2025 minus 2019)
-![NDVI change map](vegetatioin map.png)
+![NDVI change map](vegetation_map.png).
 
 The biggest change in my study area is on the water, not on the land. In the
 northern part of Hartbeespoort Dam, the surface was covered in green in 2019,
